@@ -1,0 +1,4 @@
+github.com/vmihailenco/msgpack/v5 v5.4.1 h1:cekpy1lantKJ6j78HjUoKbAlBDrNlgpWOnkBIeBaIAM=
+github.com/vmihailenco/msgpack/v5 v5.4.1/go.mod h1:GaZTcdztHZO7Is6pjQ2etjKBMFuBnUYFZBm5p6K8MxA=
+github.com/vmihailenco/tagparser/v2 v2.0.0 h1:Dp818bxd5cBSm3uZxXVhRmLHqKolZy0KyToBE3lqMAs=
+github.com/vmihailenco/tagparser/v2 v2.0.0/go.mod h1:Wri+At7QHwmBWwF9GclrudGPq3T3pqa4lBxe3jFOPhA=
