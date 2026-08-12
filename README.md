@@ -24,7 +24,7 @@ Uma implementação completa e idiomática do protocolo **MessagePack-RPC** para
 ## Instalação
 
 ```bash
-go get github.com/gomsgpack-rpc/gomsgpack-rpc
+go get github.com/KiamMota/gomsgpack-rpc
 ```
 
 ---
