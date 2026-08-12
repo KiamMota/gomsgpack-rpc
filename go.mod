@@ -1,4 +1,4 @@
-module github.com/gomsgpack-rpc/gomsgpack-rpc
+module github.com/KiamMota/gomsgpack-rpc
 
 go 1.21
 
